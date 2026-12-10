@@ -9,7 +9,7 @@
 </p>
 
 Há **6 anos** coloco software em produção. Microsserviços de **antifraude, pagamentos e limite da conta do Itaú**. Depois vieram os fluxos orientados a eventos de uma **plataforma de seguro de vida na AWS**. Hoje construo **agentes de IA, servidores MCP e RAG** na AstraOS, a plataforma de IA generativa da **Cadastra**. 
-No meu lazer eu desenvolvo plataformas SaaS, produtos de e-commerce e de assinatura, além de aplicações corporativas — do levantamento de requisitos até a colocação em produção.
+No tempo livre eu desenvolvo plataformas SaaS & ERP, sistemas para veterinários, sites para e-commerce, landinpages, além de aplicações corporativas — do levantamento de requisitos até a colocação em produção.
 
 ### `stack`
 
