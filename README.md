@@ -34,7 +34,7 @@ Há **6 anos** coloco software em produção. Comecei em sistemas onde falhar cu
 <table>
   <tr><td><b>OrdenaHub</b></td><td>ERP em nuvem multiempresa: ordens de serviço, estoque, financeiro e emissão de NF-e, NFC-e e NFS-e.</td></tr>
   <tr><td><b>Vetnix</b></td><td>Gestão de clínicas e hospitais veterinários, com portal do tutor e boletins de internação pelo WhatsApp.</td></tr>
-  <tr><td><b>Mix Awards</b></td><td>Estatísticas, ranking e figurinhas colecionáveis para uma comunidade de jogadores da GamersClub.</td></tr>
+  <tr><td><b>Mix Awards</b></td><td>Plataforma Gaming de CS2 com Partidas, Estatísticas, Ranking e Figurinhas Colecionáveis para uma comunidade de jogadores da GamersClub.</td></tr>
 </table>
 
 <p align="center">
