@@ -38,7 +38,7 @@ No tempo livre eu desenvolvo plataformas SaaS & ERP, sistemas para veterinários
   <tr><td><b>Mix Awards</b></td><td>Plataforma Gaming de CS2 com Partidas, Estatísticas, Ranking e Figurinhas Colecionáveis para uma comunidade de jogadores da GamersClub.</td></tr>
 </table>
 
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-light.svg" width="100%" alt="Quadro de contribuições de Rafael Carvalho" />
@@ -47,4 +47,4 @@ No tempo livre eu desenvolvo plataformas SaaS & ERP, sistemas para veterinários
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=raelcarvalho&background=0d1117&border=21262d&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=e6edf3&dates=7d8590&currStreakNum=e6edf3&sideNums=e6edf3&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
+</p> -->
