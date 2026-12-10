@@ -45,6 +45,6 @@ No tempo livre eu desenvolvo plataformas SaaS & ERP, sistemas para veterinários
   </picture>
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=raelcarvalho&background=0d1117&border=21262d&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=e6edf3&dates=7d8590&currStreakNum=e6edf3&sideNums=e6edf3&locale=pt_BR" alt="Sequência de contribuições" />
-</p> -->
+</p>
