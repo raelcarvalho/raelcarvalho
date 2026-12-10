@@ -13,30 +13,35 @@ Há **6 anos** coloco software em produção. Comecei em sistemas onde falhar cu
 ### `stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,java,spring,python,react,svelte,postgres,kafka,aws,gcp,terraform&perline=12&theme=dark" alt="TypeScript, Node.js, Java, Spring Boot, Python, React, Svelte, PostgreSQL, Kafka, AWS, GCP, Terraform" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" title="TypeScript" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" title="Node.js" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" title="Java" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="48" title="Spring Boot" alt="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" title="Python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" title="React" alt="React" />
+  <img src="https://skillicons.dev/icons?i=svelte&theme=dark" width="48" title="Svelte" alt="Svelte" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" title="PostgreSQL" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="48" title="Apache Kafka" alt="Apache Kafka" />
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" title="AWS" alt="AWS" />
+  <img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="48" title="Google Cloud" alt="Google Cloud" />
+  <img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="48" title="Terraform" alt="Terraform" />
 </p>
 
 <sub>AdonisJS · Express · Fastify · Vue · Tailwind · DynamoDB · MongoDB · Redis · SQS · EventBridge · Docker · GitHub Actions · LLMs · MCP · RAG · AWS Certified Cloud Practitioner</sub>
 
 ### `projetos próprios`, do banco de dados à tela
 
-| | |
-| :-- | :-- |
-| **OrdenaHub** | ERP em nuvem multiempresa: ordens de serviço, estoque, financeiro e emissão de NF-e, NFC-e e NFS-e. |
-| **Vetnix** | Gestão de clínicas e hospitais veterinários, com portal do tutor e boletins de internação pelo WhatsApp. |
-| **[Mix Awards](https://github.com/raelcarvalho/mix-awards)** | Estatísticas, ranking e figurinhas colecionáveis para uma comunidade de jogadores da GamersClub. |
-
-### `git log --graph`
+<table>
+  <tr><td><b>OrdenaHub</b></td><td>ERP em nuvem multiempresa: ordens de serviço, estoque, financeiro e emissão de NF-e, NFC-e e NFS-e.</td></tr>
+  <tr><td><b>Vetnix</b></td><td>Gestão de clínicas e hospitais veterinários, com portal do tutor e boletins de internação pelo WhatsApp.</td></tr>
+  <tr><td><b>Mix Awards</b></td><td>Estatísticas, ranking e figurinhas colecionáveis para uma comunidade de jogadores da GamersClub.</td></tr>
+</table>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-light.svg" width="100%" alt="Quadro de contribuições de Rafael Carvalho" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raelcarvalho&bg_color=0d1117&color=7d8590&line=39d353&point=e6edf3&area=true&area_color=26a641&hide_border=true&custom_title=commits%20nos%20%C3%BAltimos%2030%20dias" width="100%" alt="Gráfico de atividade dos últimos 30 dias" />
 </p>
 
 <p align="center">
