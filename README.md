@@ -40,11 +40,11 @@ No tempo livre eu desenvolvo plataformas SaaS & ERP, sistemas para veterinários
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/contrib-dark.svg" />
+    <img src="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/contrib-light.svg" width="100%" alt="Contribuições no ano" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-light.svg" width="100%" alt="Quadro de contribuições de Rafael Carvalho" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=raelcarvalho&hide_current_streak=true&hide_longest_streak=true&hide_border=true&card_width=240&background=00000000&sideNums=39d353&sideLabels=7d8590&dates=7d8590&locale=pt_BR" alt="Total de contribuições" />
 </p>
