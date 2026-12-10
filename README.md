@@ -8,7 +8,8 @@
   <a href="mailto:rafael.carvalho.xd1@gmail.com"><img src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353" /></a>
 </p>
 
-Há **6 anos** coloco software em produção. Comecei em sistemas onde falhar custa caro, nos microsserviços de **antifraude, pagamentos e limite da conta do Itaú**. Depois vieram os fluxos orientados a eventos de uma **plataforma de seguro de vida na AWS**. Hoje construo **agentes de IA, servidores MCP e RAG** na AstraOS, a plataforma de IA generativa da **Cadastra**. Antes do código, foram 5 anos em suporte de TI, então penso em quem vai operar o sistema desde o primeiro dia.
+Há **6 anos** coloco software em produção. Microsserviços de **antifraude, pagamentos e limite da conta do Itaú**. Depois vieram os fluxos orientados a eventos de uma **plataforma de seguro de vida na AWS**. Hoje construo **agentes de IA, servidores MCP e RAG** na AstraOS, a plataforma de IA generativa da **Cadastra**. 
+No meu lazer eu desenvolvo plataformas SaaS, produtos de e-commerce e de assinatura, além de aplicações corporativas — do levantamento de requisitos até a colocação em produção.
 
 ### `stack`
 
