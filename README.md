@@ -41,7 +41,7 @@ No tempo livre eu desenvolvo plataformas SaaS & ERP, sistemas para veterinários
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/contrib-dark.svg" />
-    <img src="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/contrib-light.svg" width="100%" alt="Contribuições no ano" />
+    <img src="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/contrib-light.svg" width="100%" alt="1.500+ commits em repositórios corporativos (2020–2025) e contribuições no perfil pessoal desde out/2025" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raelcarvalho/raelcarvalho/output/snake-dark.svg" />

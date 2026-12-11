@@ -19,14 +19,33 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          YEAR=$(date -u +%Y)
-          TOTAL=$(gh api graphql -f query='query($u:String!,$f:DateTime!){user(login:$u){contributionsCollection(from:$f){contributionCalendar{totalContributions}}}}' \
-            -f u="${{ github.repository_owner }}" -f f="${YEAR}-01-01T00:00:00Z" \
-            --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+          Q='query($u:String!,$f:DateTime!,$t:DateTime!){user(login:$u){contributionsCollection(from:$f,to:$t){contributionCalendar{totalContributions}}}}'
+          NOW=$(date -u +%Y)
+          TOTAL=0
+          for y in $(seq 2025 "$NOW"); do
+            if [ "$y" = 2025 ]; then F="2025-10-01T00:00:00Z"; else F="${y}-01-01T00:00:00Z"; fi
+            N=$(gh api graphql -f query="$Q" -f u="${{ github.repository_owner }}" -f f="$F" -f t="${y}-12-31T23:59:59Z" \
+              --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+            TOTAL=$((TOTAL + N))
+          done
+          FMT=$(printf "%d" "$TOTAL" | sed ':a;s/\B[0-9]\{3\}\>/.&/;ta')
+          FONT="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
           for theme in dark light; do
-            if [ "$theme" = dark ]; then C="#e6edf3"; else C="#1f2328"; fi
+            if [ "$theme" = dark ]; then C="#e6edf3"; M="#7d8590"; G1="#26a641"; G2="#7ee787"; else C="#1f2328"; M="#59636e"; G1="#1a7f37"; G2="#2da44e"; fi
             sudo tee "dist/contrib-$theme.svg" > /dev/null <<SVG
-          <svg xmlns="http://www.w3.org/2000/svg" width="880" height="36" viewBox="0 0 880 36"><text x="16" y="24" fill="$C" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">$TOTAL contribuições em $YEAR</text></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox">
+                <stop offset="0" stop-color="$G1"/><stop offset="0.5" stop-color="$G2"/><stop offset="1" stop-color="$G1"/>
+                <animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/>
+                <animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/>
+              </linearGradient>
+            </defs>
+            <g font-family="$FONT" font-size="15">
+              <text x="16" y="24" fill="$M"><tspan fill="url(#g)" font-weight="700" font-size="17">1.500+ commits</tspan><tspan fill="$C"> em sistemas críticos de produção</tspan> · 2020–set/2025, repositórios corporativos privados</text>
+              <text x="16" y="50" fill="$M"><tspan fill="url(#g)" font-weight="700" font-size="17">$FMT contribuições</tspan><tspan fill="$C"> em produtos próprios</tspan> · desde out/2025, perfil pessoal</text>
+            </g>
+          </svg>
           SVG
           done
       - uses: crazy-max/ghaction-github-pages@v4
