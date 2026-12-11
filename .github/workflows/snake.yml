@@ -43,7 +43,7 @@ jobs:
             </defs>
             <g font-family="$FONT" font-size="15">
               <text x="16" y="24" fill="$M"><tspan fill="url(#g)" font-weight="700" font-size="17">1.500+ commits</tspan><tspan fill="$C"> em sistemas críticos de produção</tspan> · 2020–set/2025, repositórios corporativos privados</text>
-              <text x="16" y="50" fill="$M"><tspan fill="url(#g)" font-weight="700" font-size="17">$FMT contribuições</tspan><tspan fill="$C"> em produtos próprios</tspan> · desde out/2025, perfil pessoal</text>
+              <text x="16" y="50" fill="$M"><tspan fill="url(#g)" font-weight="700" font-size="17">$FMT contribuições</tspan><tspan fill="$C"> para empresa Cadastra e produtos próprios</tspan> · desde out/2025, perfil pessoal</text>
             </g>
           </svg>
           SVG
