@@ -25,7 +25,7 @@ jobs:
             --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
           for theme in dark light; do
             if [ "$theme" = dark ]; then C="#e6edf3"; else C="#1f2328"; fi
-            cat > "dist/contrib-$theme.svg" <<SVG
+            sudo tee "dist/contrib-$theme.svg" > /dev/null <<SVG
           <svg xmlns="http://www.w3.org/2000/svg" width="880" height="36" viewBox="0 0 880 36"><text x="16" y="24" fill="$C" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">$TOTAL contribuições em $YEAR</text></svg>
           SVG
           done
